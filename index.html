@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>90-Day Developer Growth Tracker – Track Your Coding Learning Progress</title>
+  <meta name="description" content="Track your 90-day coding roadmap with daily tasks, study hours, skill progress, project milestones and learning reports. Free developer productivity tracker.">
+  <link rel="canonical" href="https://makemyvisuals.com/tools/90-day-developer-tracker">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="90-Day Developer Growth Tracker – Track Your Coding Learning Progress">
+  <meta property="og:description" content="Track your 90-day coding roadmap with daily tasks, study hours, skill progress, project milestones and learning reports. Free developer productivity tracker.">
+  <meta property="og:url" content="https://makemyvisuals.com/tools/90-day-developer-tracker">
+  <meta property="og:site_name" content="MakeMyVisuals">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M8 20l5-5 4 4 7-8' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    // Apply theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('dgt.v1') || '{}').settings || {};
+        var t = s.theme === 'dark' ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 20l5-5 4 4 7-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text"><strong>DevGrowth</strong><small>90-Day Tracker</small></span>
+      </div>
+      <nav>
+        <ul class="nav" id="nav"></ul>
+      </nav>
+      <p class="sidebar-foot">Data is stored only in this browser.</p>
+    </aside>
+    <div class="backdrop" id="backdrop" hidden></div>
+
+    <div class="content">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-controls="sidebar" aria-expanded="false"></button>
+        <h1 class="page-title" id="pageTitle">Dashboard</h1>
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode"></button>
+      </header>
+      <main id="main" class="main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <noscript><p style="padding:2rem">This tracker requires JavaScript to run.</p></noscript>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="roadmap.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
